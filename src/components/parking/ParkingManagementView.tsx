@@ -386,15 +386,6 @@ export const ParkingManagementView: React.FC<ParkingManagementViewProps> = ({ re
           <div className="bg-white rounded-xl border border-slate-200 p-12 text-center text-slate-400 text-xs">
             <Car className="w-8 h-8 text-slate-300 mx-auto mb-2" />
             <p>해당 조건의 등록된 방문차량 내역이 없습니다.</p>
-            {!readOnly && (
-              <button
-                type="button"
-                onClick={() => setIsRegisterModalOpen(true)}
-                className="mt-3 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg text-xs cursor-pointer"
-              >
-                새 방문차량 등록하기
-              </button>
-            )}
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">

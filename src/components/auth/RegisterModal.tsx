@@ -177,8 +177,6 @@ export const RegisterModal: React.FC<RegisterModalProps> = ({ isOpen, onClose, o
                   <option value="102동">102동</option>
                   <option value="103동">103동</option>
                   <option value="104동">104동</option>
-                  <option value="105동">105동</option>
-                  <option value="106동">106동</option>
                 </select>
               </div>
 
@@ -225,7 +223,9 @@ export const RegisterModal: React.FC<RegisterModalProps> = ({ isOpen, onClose, o
                   <option value="30대">30대</option>
                   <option value="40대">40대</option>
                   <option value="50대">50대</option>
-                  <option value="60대 이상">60대 이상</option>
+                  <option value="60대">60대</option>
+                  <option value="70대">70대</option>
+                  <option value="80대 이상">80대 이상</option>
                 </select>
               </div>
             </div>

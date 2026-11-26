@@ -45,8 +45,8 @@ export const EmergencyContactModal: React.FC<EmergencyContactModalProps> = ({ is
     },
     {
       category: '24시간 긴급',
-      name: '단지 방재실 / 정문 경비실',
-      phone: '02-3289-1115',
+      name: '단지 상황실 / 방재실 ',
+      phone: '02-3289-1129 : 02-3289-1121',
       hours: '연중무휴 24시간 상시 대기',
       description: '야간 누수, 정전, 주차 차단기 장애, 긴급 보안 출동',
       icon: <ShieldAlert className="w-4 h-4 text-rose-600" />,
@@ -63,8 +63,8 @@ export const EmergencyContactModal: React.FC<EmergencyContactModalProps> = ({ is
     },
     {
       category: '승강기',
-      name: '현대엘리베이터 긴급상황실',
-      phone: '1577-0603',
+      name: '티센크루프 긴급상황실',
+      phone: '1899-9070',
       hours: '24시간 원격관제 및 긴급출동',
       description: '승강기 갇힘 사고 및 운행 이상 즉시 출동 지원',
       icon: <Wrench className="w-4 h-4 text-indigo-600" />,
@@ -176,7 +176,7 @@ export const EmergencyContactModal: React.FC<EmergencyContactModalProps> = ({ is
           </div>
 
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-3.5 text-xs text-amber-900 leading-relaxed">
-            <strong>야간 및 공휴일 비상 대응 안내:</strong> 평일 업무시간(09:00~18:00) 외 세대 내 급수 누수, 정전, 승강기 이상 등 긴급 사고 발생 시 <strong>단지 방재실/경비실(02-3289-1115)</strong>로 연락하시면 당직 근무자가 즉시 출동하여 초동 조치를 진행합니다.
+            <strong>야간 및 공휴일 비상 대응 안내:</strong> 평일 업무시간(09:00~18:00) 외 세대 내 급수 누수, 정전, 승강기 이상 등 긴급 사고 발생 시 <strong>단지 방재실/경비실(02-3289-1129)</strong>로 연락하시면 당직 근무자가 즉시 출동하여 초동 조치를 진행합니다.
           </div>
         </div>
 

@@ -170,10 +170,10 @@ const MainAppContent: React.FC = () => {
           {/* Address, Contact & Copyright */}
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-[11px] text-slate-400">
             <p className="leading-relaxed">
-              [07072]서울특별시 동작구 신대방1가길 38 | Tel. 02) 3289-1113 | Fax. 02) 3289-1114 | E-mail : djstv111300@naver.com
+              [07072]서울특별시 동작구 신대방1가길 38 | Tel. 02) 3289-1113 | Fax. 02) 3289-1114 | E-mail : djstv111300@naver.com  방재실 : 02) 3289-1121  상황실 : 02) 3289-1129
             </p>
             <p className="shrink-0 text-slate-400 font-medium">
-              Copyright ⓒ 동작상떼빌 관리사무소 All Rights Reserved.
+              Copyright ⓒ 동작상떼빌 관리사무소 All Rights Reserved. 
             </p>
           </div>
         </div>

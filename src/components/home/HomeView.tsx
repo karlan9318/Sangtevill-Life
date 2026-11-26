@@ -68,7 +68,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onOpenNoticeDetail, onOpenVo
               <span className="w-2 h-2 rounded-full bg-emerald-400" />
               <span>상떼빌라이프 스마트 입주민 포털</span>
               <span aria-hidden="true">·</span>
-              <span>동작상떼빌 520세대 거주단지</span>
+              <span>동작상떼빌 545세대 거주단지</span>
             </div>
 
             {/* Emergency Contact Quick Button in Logged-in Home */}

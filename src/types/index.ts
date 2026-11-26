@@ -23,7 +23,7 @@ export interface ResidentUser {
   deviceId: string;         // 등록된 핸드폰 기기 고유 ID
   registeredAt: string;
   approvedAt?: string;
-  ageGroup: '20대' | '30대' | '40대' | '50대' | '60대 이상';
+  ageGroup: '20대' | '30대' | '40대' | '50대' | '60대' | '70대' | '80대 이상';
   avatar?: string;
 }
 

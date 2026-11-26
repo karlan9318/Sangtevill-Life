@@ -252,7 +252,7 @@ export const LoggedOutView: React.FC<LoggedOutViewProps> = ({
               동작상떼빌 관리사무소 안내
             </h4>
             <p className="text-xs text-slate-600 mt-0.5">
-              [07072] 서울특별시 동작구 신대방1가길 38 | Tel. 02) 3289-1113 | Fax. 02) 3289-1114
+              [07072] 서울특별시 동작구 신대방1가길 38 | 사무실 Tel. 02) 3289-1113 | Fax. 02) 3289-1114 | 방재실 : 02) 3289-1121 | 상황실 02) 3289-1129
             </p>
           </div>
         </div>

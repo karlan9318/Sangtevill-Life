@@ -146,7 +146,7 @@ export const PolicyModal: React.FC<PolicyModalProps> = ({
                   <p><strong>팩스번호:</strong> Fax. 02) 3289-1114</p>
                   <p><strong>이메일:</strong> djstv111300@naver.com</p>
                   <p><strong>업무시간:</strong> 평일 09:00 ~ 18:00 (점심시간 12:00 ~ 13:00)</p>
-                  <p><strong>방재실 24시간 긴급전화:</strong> 02) 3289-1113 (내선 9번 또는 방재실 직통 연결)</p>
+                  <p><strong>방재실 24시간 긴급전화:</strong> 02) 3289-1121 </p>
                 </div>
               </div>
 
